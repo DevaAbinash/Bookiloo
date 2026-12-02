@@ -191,6 +191,9 @@ export function AppShell({ children }: { children: ReactNode }) {
       </aside>
       <div className="app-body">
         <header className="topbar">
+          <Link to="/" className="mobile-brand" aria-label="Bookiloo home">
+            <img src="/bookiloo-mark.png" alt="" width={28} height={28} />
+          </Link>
           <form
             className="w-full max-w-[520px]"
             onSubmit={(e) => {

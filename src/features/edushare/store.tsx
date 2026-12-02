@@ -54,7 +54,7 @@ const initialState: State = {
       status: "pending",
     },
   ],
-  dark: false,
+  dark: true,
   onboarded: false,
 };
 interface Store extends State {
@@ -114,7 +114,7 @@ export function EduProvider({ children }: { children: ReactNode }) {
       if (raw) {
         const parsed = JSON.parse(raw) as State;
         if (Array.isArray(parsed.resources) && parsed.actions && parsed.student)
-          setState({ ...initialState, ...parsed });
+          setState({ ...initialState, ...parsed, dark: localStorage.getItem("bookiloo-theme-v2") ? parsed.dark : true });
       }
     } catch {
       toast.error("Could not restore your demo. Starting with fresh sample data.");
@@ -125,6 +125,7 @@ export function EduProvider({ children }: { children: ReactNode }) {
     if (!ready) return;
     try {
       localStorage.setItem("edushare-demo-v1", JSON.stringify(state));
+      localStorage.setItem("bookiloo-theme-v2", "1");
     } catch {
       toast.error("Your browser could not save this change.");
     }

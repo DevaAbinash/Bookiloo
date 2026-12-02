@@ -36,19 +36,19 @@ export function HomePage() {
     <div className="feed-layout">
       <div className="min-w-0">
         <PageHeading
-          title={`Hey ${store.student.name.split(" ")[0]}, let’s learn something. 👋`}
-          description="A little discovery today. A little more confidence tomorrow."
+          title="Discover your next study resource."
+          description={`Curated for ${store.student.name.split(" ")[0]} · Find papers, notes and study guides in one place.`}
         />
         <section className="study-banner">
           <div>
             <div className="mb-2 flex items-center gap-1.5 text-[9px] font-bold uppercase">
               <Sparkles className="size-3" />
-              Your next breakthrough awaits
+              Study smarter, together
             </div>
             <h2>
-              Good resources.
+              Find what you need.
               <br />
-              Great possibilities.
+              Share what you know.
             </h2>
             <p>
               Find the notes, papers, and guidance
@@ -82,7 +82,7 @@ export function HomePage() {
           )}
         </div>
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="section-title">Your daily dose of discovery</h2>
+          <h2 className="section-title">Discover resources</h2>
           <div className="flex gap-2">
             <label className="flex items-center gap-1 text-[10px] text-muted-foreground">
               <GraduationCap className="size-3.5" />

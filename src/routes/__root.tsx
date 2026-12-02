@@ -85,14 +85,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "EduShare — Your study community" },
+      { title: "Bookiloo — Your study community" },
       {
         name: "description",
         content:
           "Discover, share, and save Sri Lankan O/L and A/L study resources. Interactive educational prototype.",
       },
-      { name: "author", content: "EduShare" },
-      { property: "og:title", content: "EduShare — Your study community" },
+      { name: "author", content: "Bookiloo" },
+      { property: "og:title", content: "Bookiloo — Your study community" },
       {
         property: "og:description",
         content: "A focused community for Sri Lankan students and educators.",

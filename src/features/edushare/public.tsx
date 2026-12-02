@@ -42,7 +42,7 @@ export function WelcomePage() {
       <section className="landing-hero">
         <span className="demo-pill">
           <Sparkles className="size-3 text-primary" />
-          The EduShare prototype · Made for curious minds
+          The Bookiloo prototype · Made for curious minds
         </span>
         <h1>
           Your next exam
@@ -60,7 +60,7 @@ export function WelcomePage() {
             </Link>
           </Button>
           <Button asChild variant="outline" size="lg">
-            <Link to="/register">Join EduShare</Link>
+            <Link to="/register">Join Bookiloo</Link>
           </Button>
         </div>
         <div className="mt-7 flex flex-wrap justify-center gap-5 text-[11px] text-muted-foreground">
@@ -188,7 +188,7 @@ export function WelcomePage() {
           Your next breakthrough is a click away.
         </h2>
         <p className="mt-3 text-xs text-muted-foreground">
-          No account required. Explore the complete EduShare demo.
+          No account required. Explore the complete Bookiloo demo.
         </p>
         <Button asChild className="mt-6">
           <Link to="/">
@@ -199,7 +199,7 @@ export function WelcomePage() {
       <footer className="public-nav flex-wrap gap-4">
         <Brand />
         <p className="text-[10px] leading-6 text-muted-foreground">
-          © 2026 EduShare · Educational prototype
+          © 2026 Bookiloo · Educational prototype
           <br />
           All resources, people, and statistics are fictional demo content.
         </p>
@@ -246,7 +246,7 @@ export function AuthPage({ register = false }: { register?: boolean }) {
             </span>
           </div>
         </div>
-        <span className="demo-pill self-start">EduShare prototype · No real authentication</span>
+        <span className="demo-pill self-start">Bookiloo prototype · No real authentication</span>
       </section>
       <section className="auth-form">
         <form
@@ -270,7 +270,7 @@ export function AuthPage({ register = false }: { register?: boolean }) {
             className="mb-6 flex items-center gap-2 text-xs text-muted-foreground"
           >
             <ChevronLeft className="size-4" />
-            Back to EduShare
+            Back to Bookiloo
           </Link>
           <h1 className="text-3xl font-bold">
             {register ? "Start your next chapter." : "Welcome back, learner."}
@@ -342,7 +342,7 @@ export function AuthPage({ register = false }: { register?: boolean }) {
             Continue as Demo Student
           </Button>
           <p className="mt-6 text-center text-xs text-muted-foreground">
-            {register ? "Already have a demo profile?" : "New to EduShare?"}{" "}
+            {register ? "Already have a demo profile?" : "New to Bookiloo?"}{" "}
             <Link to={register ? "/login" : "/register"} className="font-semibold text-primary">
               {register ? "Log in" : "Create account"}
             </Link>

@@ -5,7 +5,7 @@ export const Route = createFileRoute("/settings")({
   head: () =>
     pageHead(
       "Learning preferences",
-      "Personalize your learning preferences, appearance, and browser-local EduShare demo.",
+      "Personalize your learning preferences, appearance, and browser-local Bookiloo demo.",
     ),
   component: SettingsPage,
 });

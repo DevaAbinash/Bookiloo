@@ -1,26 +1,27 @@
-# Screenshot To Spark
+# Bookiloo
 
-Implement exactly the screenshot and nothing else
+Educational resource-sharing interactive prototype for Sri Lankan students. Rebranded from the existing EduShare Lovable source. Uses React, TanStack Start, Vite and Tailwind. No Supabase credentials required for this demo.
 
-This project was built with [Lovable](https://lovable.dev).
+## Run locally (Windows / PowerShell)
 
-**Live app**: https://screenshot-to-spark-1884.lovable.app
+Extract this archive, open the Bookiloo folder containing `package.json` in VS Code, then open Terminal > New Terminal.
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/d3dba9e6-e776-4dbc-91e3-a061dd914c1a).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```powershell
+npm install
 npm run dev
 ```
+
+Open the Local URL printed by Vite (usually http://localhost:5173 or another port shown in the terminal).
+
+## Checks
+
+```powershell
+npm test
+npm run build
+```
+
+The existing prototype uses localStorage and IndexedDB, not a shared cloud database. Existing storage identifiers have been retained to avoid losing browser-local data when updating the same origin. Authentication, moderation and ranking are demonstrations only. Branding has been updated using the supplied logo; the book symbol is cropped from the original, with the wordmark rendered as text for dark/light readability.
+
+Original live demo (not updated by this archive): https://screenshot-to-spark-1884.lovable.app/
+
+Deployment requires a compatible TanStack Start hosting environment and a successful build. No deployment or GitHub push has been performed.

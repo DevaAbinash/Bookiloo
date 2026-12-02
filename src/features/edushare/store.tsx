@@ -277,6 +277,6 @@ export function EduProvider({ children }: { children: ReactNode }) {
 }
 export function useEdu() {
   const store = useContext(StoreContext);
-  if (!store) throw new Error("EduShare provider missing");
+  if (!store) throw new Error("Bookiloo provider missing");
   return store;
 }

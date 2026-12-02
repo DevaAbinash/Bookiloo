@@ -50,11 +50,10 @@ export function Brand() {
   return (
     <Link to="/" className="brand">
       <span className="brand-mark">
-        <BookOpen strokeWidth={2.2} />
+        <img src="/bookiloo-mark.png" alt="" width={40} height={36} />
       </span>
       <span>
-        Edu<span className="text-primary">Share</span>
-        <span className="text-success">.</span>
+        bookiloo<span className="text-primary">.</span>
       </span>
     </Link>
   );
@@ -300,7 +299,7 @@ export function DocumentCover({
         aria-label={`Preview ${resource.title}`}
       >
         <div className="document-brand">
-          EDUSHARE <BookOpen className="size-2" />
+          BOOKILOO <BookOpen className="size-2" />
         </div>
         <div className="document-level">
           {resource.level} · {resource.medium} Medium
@@ -629,13 +628,13 @@ export function RightSidebar() {
         Educational demo · All people and activity are fictional.
         <br />
         <Link to="/welcome" className="hover:text-primary">
-          About EduShare
+          About Bookiloo
         </Link>{" "}
         ·{" "}
         <Link to="/admin" className="hover:text-primary">
           Demo moderation
         </Link>
-        <br />© 2026 EduShare. Learn. Share. Grow.
+        <br />© 2026 Bookiloo. Learn. Share. Grow.
       </p>
     </aside>
   );

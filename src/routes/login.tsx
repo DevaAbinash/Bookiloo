@@ -5,7 +5,7 @@ export const Route = createFileRoute("/login")({
   head: () =>
     pageHead(
       "Welcome back",
-      "Enter EduShare instantly as a demo student. No real authentication required.",
+      "Enter Bookiloo instantly as a demo student. No real authentication required.",
     ),
   component: AuthPage,
 });

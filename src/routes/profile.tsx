@@ -5,7 +5,7 @@ export const Route = createFileRoute("/profile")({
   head: () =>
     pageHead(
       "Your contributor profile",
-      "Your EduShare demo profile, uploaded resources, achievements, and learning activity.",
+      "Your Bookiloo demo profile, uploaded resources, achievements, and learning activity.",
     ),
   component: ProfilePage,
 });

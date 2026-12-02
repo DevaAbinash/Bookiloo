@@ -5,7 +5,7 @@ export const Route = createFileRoute("/contributor/$id")({
   head: ({ params }) =>
     pageHead(
       contributors.find((c) => c.id === params.id)?.name || "Contributor profile",
-      "Meet an EduShare demo contributor and explore their educational resources and achievements.",
+      "Meet an Bookiloo demo contributor and explore their educational resources and achievements.",
     ),
   component: Page,
 });

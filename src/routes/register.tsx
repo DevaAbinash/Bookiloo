@@ -5,7 +5,7 @@ export const Route = createFileRoute("/register")({
   head: () =>
     pageHead(
       "Join the learning community",
-      "Create a simulated student profile and personalize your local EduShare demo experience.",
+      "Create a simulated student profile and personalize your local Bookiloo demo experience.",
     ),
   component: Page,
 });

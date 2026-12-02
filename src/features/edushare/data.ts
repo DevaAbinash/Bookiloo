@@ -432,13 +432,13 @@ export const initialResources: Resource[] = seeds.map((s, i) => ({
   color: s[7],
   pages: s[8],
   year: i % 5 === 0 ? "2024" : "2025",
-  description: `A carefully organized ${s[1].toLowerCase()} resource for ${s[3]} students. Build your understanding with focused practice, key concepts, and useful revision prompts. This is original EduShare demonstration material, not an official examination paper.`,
+  description: `A carefully organized ${s[1].toLowerCase()} resource for ${s[3]} students. Build your understanding with focused practice, key concepts, and useful revision prompts. This is original Bookiloo demonstration material, not an official examination paper.`,
   verified: i % 4 !== 3,
   views: 1240 - i * 37,
   downloads: 428 - i * 13,
   helpful: 86 - i * 3,
   created: `2026-11-${String(30 - i).padStart(2, "0")}`,
-  source: "Original EduShare demo material",
+  source: "Original Bookiloo demo material",
 }));
 export interface Actions {
   saved: string[];
@@ -509,9 +509,9 @@ export function filterResources(resources: Resource[], filters: ResourceFilters)
 export function pageHead(title: string, description: string) {
   return {
     meta: [
-      { title: `${title} | EduShare` },
+      { title: `${title} | Bookiloo` },
       { name: "description", content: description },
-      { property: "og:title", content: `${title} | EduShare` },
+      { property: "og:title", content: `${title} | Bookiloo` },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

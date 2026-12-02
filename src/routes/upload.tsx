@@ -5,7 +5,7 @@ export const Route = createFileRoute("/upload")({
   head: () =>
     pageHead(
       "Share a resource",
-      "Share an original educational document with the EduShare demo community, saved only in your browser.",
+      "Share an original educational document with the Bookiloo demo community, saved only in your browser.",
     ),
   component: UploadPage,
 });

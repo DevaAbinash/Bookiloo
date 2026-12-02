@@ -5,7 +5,7 @@ export const Route = createFileRoute("/resource/$id")({
   head: ({ params }) =>
     pageHead(
       initialResources.find((r) => r.id === params.id)?.title || "Educational resource",
-      "Preview, save, and download an educational document in the EduShare prototype.",
+      "Preview, save, and download an educational document in the Bookiloo prototype.",
     ),
   component: Page,
 });

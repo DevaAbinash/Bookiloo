@@ -5,7 +5,7 @@ export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
       "Your study space",
-      "Discover personalized O/L and A/L study resources in the EduShare demo community.",
+      "Discover personalized O/L and A/L study resources in the Bookiloo demo community.",
     ),
   component: HomePage,
 });

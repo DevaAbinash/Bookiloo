@@ -37,13 +37,13 @@
   --background: oklch(0.98 0.004 250);
   --foreground: oklch(0.25 0.022 263);
   --card: oklch(1 0 0);
-  --primary: oklch(0.511 0.23 277);
+  --primary: #6D28D9;
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.95 0.015 277);
-  --secondary-foreground: oklch(0.47 0.17 277);
+  --secondary: #F3EDFF;
+  --secondary-foreground: #5B21B6;
   --muted: oklch(0.96 0.005 260);
   --muted-foreground: oklch(0.56 0.022 260);
-  --accent: oklch(0.95 0.022 277);
+  --accent: #EDE9FE;
   --border: oklch(0.925 0.008 260);
   --destructive: oklch(0.6 0.2 25);
   --success: oklch(0.66 0.16 163);
@@ -73,8 +73,8 @@
   --background: oklch(0.18 0.028 262);
   --foreground: oklch(0.93 0.008 260);
   --card: oklch(0.23 0.028 262);
-  --primary: oklch(0.68 0.18 278);
-  --primary-foreground: oklch(0.98 0.005 270);
+  --primary: #A78BFA;
+  --primary-foreground: #17102A;
   --secondary: oklch(0.3 0.045 278);
   --secondary-foreground: oklch(0.8 0.1 278);
   --muted: oklch(0.27 0.024 260);
@@ -134,14 +134,15 @@
   width: 34px;
   height: 36px;
   border-radius: 9px;
-  background: var(--primary);
+  background: transparent;
   display: grid;
   place-items: center;
-  color: var(--primary-foreground);
+  flex-shrink: 0;
 }
-.brand-mark svg {
-  width: 23px;
-  height: 23px;
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 .sidebar {
   width: 224px;

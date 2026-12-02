@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,12 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Application architecture
+
+- Use TanStack file routes for each EduShare screen, with the shared shell and demo context mounted in the root; this keeps navigation and demo state consistent.
+- Keep demo resource metadata and unique interaction receipts in a versioned localStorage store, with document blobs in IndexedDB; the prototype requires no external services and must retain local uploads.
+- Keep pure filtering and reach scoring in the educational data module with concrete rule tests; repeated demo interactions must not inflate contributor points.
+- Serve original demonstration PDFs from public/demo and label them as unofficial samples; real uploaded PDFs and images are read from the browser-local document store.

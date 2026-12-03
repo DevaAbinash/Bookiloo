@@ -12,8 +12,8 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { EduProvider } from "@/features/edushare/store";
-import { AppShell } from "@/features/edushare/components";
+import { BookilooRoot } from "@/features/edushare/live-root";
+
 import { Toaster } from "@/components/ui/sonner";
 import { Button } from "@/components/ui/button";
 
@@ -140,12 +140,10 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <EduProvider>
-        <AppShell>
+      <BookilooRoot>
           <Outlet />
-        </AppShell>
         <Toaster position="bottom-right" richColors />
-      </EduProvider>
+      </BookilooRoot>
     </QueryClientProvider>
   );
 }

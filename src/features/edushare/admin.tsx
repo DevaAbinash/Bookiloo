@@ -31,7 +31,7 @@ export function AdminPage() {
         ].map(([label, value]) => (
           <div key={label} className="border-b border-border py-4">
             <div className="stat-label">{label}</div>
-            <div className="stat-number mt-2">{value.toLocaleString()}</div>
+            <div className="stat-number mt-2">{Number(value ?? 0).toLocaleString()}</div>
           </div>
         ))}
       </div>
